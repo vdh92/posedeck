@@ -81,6 +81,10 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .strip span { display: block; margin-top: .6rem; }
 .cards p { margin-top: 1rem; }
 
+.ways { background: var(--panel); }
+.ways ul { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem 3rem; }
+.ways li { display: grid; gap: .5rem; align-content: start; }
+
 .private { background: #2a0419; }
 .facts { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .facts li { padding: .8rem 0; border-bottom: 1px solid var(--line); }
@@ -104,6 +108,7 @@ footer p { max-width: 46em; }
   .cards .strip { display: flex; overflow-x: auto; margin-inline: -1.25rem; padding: 0 1.25rem 1rem; scroll-snap-type: x proximity; }
   .strip li { flex: 0 0 9.5rem; scroll-snap-align: center; }
   .pair .phone { order: 2; }
+  .ways ul { grid-template-columns: 1fr; gap: 1.75rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
