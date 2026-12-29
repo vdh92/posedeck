@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<title>PoseDeck: juego de tarjetas de yoga en pareja para Android</title>
+<meta name="description" content="Saquen una tarjeta de yoga en pareja al azar y mantengan la postura hasta que se acabe el tiempo. 43 tarjetas ilustradas, más las suyas. Sin cuenta, sin anuncios y sin internet.">
+<meta name="theme-color" content="#3d0726">
+<link rel="canonical" href="https://vdh92.github.io/posedeck/es/">
+<link rel="alternate" hreflang="en" href="https://vdh92.github.io/posedeck/">
+<link rel="alternate" hreflang="es" href="https://vdh92.github.io/posedeck/es/">
+<link rel="alternate" hreflang="x-default" href="https://vdh92.github.io/posedeck/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PoseDeck: juego de tarjetas de yoga en pareja para Android">
+<meta property="og:description" content="Saquen una tarjeta de yoga en pareja al azar y mantengan la postura hasta que se acabe el tiempo. 43 tarjetas ilustradas, más las suyas. Sin cuenta, sin anuncios y sin internet.">
+<meta property="og:url" content="https://vdh92.github.io/posedeck/es/">
+<meta property="og:image" content="https://vdh92.github.io/posedeck/img/share-es.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon.png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<header class="hero" id="hero">
+  <div class="glow"></div><div class="drain" id="drain"></div>
+  <div class="wrap top">
+    <a class="brand" href="./"><img src="../img/icon.png" width="180" height="180" alt="">PoseDeck</a>
+    <a class="lang" href="../" lang="en" hreflang="en">English</a>
+  </div>
+  <div class="wrap lead">
+    <div class="say">
+      <h1><span>Empieza con yoga.</span> <span>Lo demás lo pones tú.</span></h1>
+      <p>Un juego de tarjetas para dos. Nadie sabe qué postura sigue ni cuánto va a durar.</p>
+      <p class="soon">Próximamente en Google Play para Android</p>
+      <a href="#video">Ver el video</a>
+    </div>
+    <div class="play">
+      <button class="deck" id="deck" type="button" aria-label="Sacar una tarjeta">
+        <span class="under"></span><span class="under"></span>
+        <span class="turn" id="turn">
+          <span class="face back"><img id="back" src="../img/back1.png" width="440" height="616" alt=""></span>
+          <span class="face front"><img id="front" src="../img/warriors.png" width="420" height="588" alt=""></span>
+        </span>
+      </button>
+      <button class="button" id="again" type="button" hidden>Sacar una tarjeta</button>
+      <div class="result">
+        <div class="clock" id="clock"></div>
+        <div aria-live="polite"><h2 id="name">Pruébenlo aquí</h2>
+        <p id="how">Toquen el mazo. Sale una postura al azar con un tiempo al azar, igual que en la app.</p></div>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+<section class="film" id="video">
+  <div class="wrap">
+    <h2>Véanlo en 48 segundos</h2>
+    <video controls preload="none" playsinline width="1280" height="720" poster="../img/video-es.jpg" aria-label="Video: cómo funciona PoseDeck"><source src="../video/posedeck-es.mp4" type="video/mp4"></video>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>Cómo se juega</h2>
+    <ol class="steps">
+      <li><img class="phone" src="../img/es-home.jpg" width="540" height="1170" loading="lazy" alt="Pantalla principal con dos mazos, tres categorías y el botón Jugar"><h3><span>1</span>Elijan sus mazos</h3><p>Jueguen con un mazo o mezclen varios. Luego elijan algo relajado, juguetón o aventurero.</p></li>
+      <li><img class="phone" src="../img/es-ready.jpg" width="540" height="1170" loading="lazy" alt="La tarjeta Árbol doble con su dibujo, sus instrucciones y el tiempo"><h3><span>2</span>Toquen Jugar</h3><p>Sale una tarjeta al azar, con unos segundos para ponerse en posición.</p></li>
+      <li><img class="phone" src="../img/es-hold.jpg" width="540" height="1170" loading="lazy" alt="La misma tarjeta más tarde: el color ya bajó una parte"><h3><span>3</span>Manténganla juntos</h3><p>El color baja con el tiempo. El teléfono vibra al final, así que no hace falta mirar la pantalla.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="own">
+  <div class="wrap pair">
+    <img class="phone" src="../img/es-create.jpg" width="658" height="1170" loading="lazy" alt="Crear una tarjeta: nombre, descripción, imagen, foto o GIF">
+    <div class="words"><h2>Luego añadan sus propias tarjetas</h2><p>Bailar lento. Preparar té. Imitar la cara del otro. Una tarjeta puede ser cualquier cosa que les guste hacer juntos.</p><p>Pónganle una foto o un GIF corto y guárdenla en su propio mazo. Las tarjetas que añadan salen junto con las demás.</p></div>
+  </div>
+</section>
+<section class="cards">
+  <div class="wrap">
+    <h2>43 tarjetas ilustradas para empezar</h2>
+    <p>Calentamiento, equilibrio, estiramientos, fuerza y descanso. Cada una tiene un dibujo e instrucciones cortas, y varias de las más difíciles sugieren una versión más fácil.</p>
+    <ul class="strip"><li class="r"><img src="../img/childs_pose.png" width="420" height="588" loading="lazy" alt=""><span>Postura del niño</span></li><li class="r"><img src="../img/seated_twist.png" width="420" height="588" loading="lazy" alt=""><span>Giro sentados</span></li><li class="p"><img src="../img/triangles.png" width="420" height="588" loading="lazy" alt=""><span>Triángulos</span></li><li class="p"><img src="../img/high_lunge.png" width="420" height="588" loading="lazy" alt=""><span>Zancada alta</span></li><li class="a"><img src="../img/dancers.png" width="420" height="588" loading="lazy" alt=""><span>Bailarines</span></li><li class="a"><img src="../img/locusts.png" width="420" height="588" loading="lazy" alt=""><span>Langostas</span></li></ul>
+  </div>
+</section>
+<section class="private">
+  <div class="wrap pair">
+    <div class="words"><h2>No puede conectarse, y es a propósito</h2><p>PoseDeck no tiene permiso de internet, así que Android le impide enviar cualquier cosa.</p>
+      <ul class="facts"><li><b>Sin cuenta, sin anuncios, sin rastreo.</b> No hay que registrarse en nada.</li><li><b>Sus tarjetas y fotos se quedan en el teléfono.</b> Solo salen si crean una copia de seguridad, y ustedes eligen dónde guardarla.</li><li><b>Bloquéenla si quieren.</b> Con un código o con la huella.</li></ul>
+      <p><a href="https://vdh92.github.io/posedeck-privacy/#es">Leer la política de privacidad</a></p></div>
+    <img class="phone" src="../img/es-privacy.jpg" width="658" height="1170" loading="lazy" alt="Pantalla de privacidad: todo se queda en este teléfono">
+  </div>
+</section>
+<section>
+  <div class="wrap pair">
+    <img class="phone wide" src="../img/es-fold.jpg" width="1200" height="906" loading="lazy" alt="Pantalla principal en un teléfono desplegado">
+    <div class="words"><h2>Más espacio en un plegable</h2><p>Al desplegar el teléfono, el mazo, la tarjeta y los botones se acomodan a la pantalla. PoseDeck funciona plegado, desplegado y de lado, en español e inglés.</p></div>
+  </div>
+</section>
+<section class="end">
+  <div class="wrap"><h2>Próximamente en Google Play</h2><p>Para teléfonos y plegables con Android 8 o más reciente. Se paga una sola vez: sin suscripción y sin anuncios.</p></div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <nav><a href="https://vdh92.github.io/posedeck-privacy/#es">Política de privacidad</a><a href="../" lang="en" hreflang="en">English</a></nav>
+    <p>Vayan a su ritmo y paren si algo duele. PoseDeck es un juego, no un consejo médico ni una clase profesional. Si hay embarazo, una lesión o un problema de salud, consulten antes a un médico.</p>
+    <p>La letra es Fredoka, con licencia SIL Open Font. Google Play y Android son marcas de Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

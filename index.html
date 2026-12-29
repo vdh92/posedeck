@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<title>PoseDeck: partner yoga card game for Android</title>
+<meta name="description" content="Deal a random partner yoga card and hold the pose until time runs out. 43 illustrated cards, plus your own. No account, no ads, no internet needed.">
+<meta name="theme-color" content="#3d0726">
+<link rel="canonical" href="https://vdh92.github.io/posedeck/">
+<link rel="alternate" hreflang="en" href="https://vdh92.github.io/posedeck/">
+<link rel="alternate" hreflang="es" href="https://vdh92.github.io/posedeck/es/">
+<link rel="alternate" hreflang="x-default" href="https://vdh92.github.io/posedeck/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PoseDeck: partner yoga card game for Android">
+<meta property="og:description" content="Deal a random partner yoga card and hold the pose until time runs out. 43 illustrated cards, plus your own. No account, no ads, no internet needed.">
+<meta property="og:url" content="https://vdh92.github.io/posedeck/">
+<meta property="og:image" content="https://vdh92.github.io/posedeck/img/share-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="hero" id="hero">
+  <div class="glow"></div><div class="drain" id="drain"></div>
+  <div class="wrap top">
+    <a class="brand" href="./"><img src="img/icon.png" width="180" height="180" alt="">PoseDeck</a>
+    <a class="lang" href="es/" lang="es" hreflang="es">Español</a>
+  </div>
+  <div class="wrap lead">
+    <div class="say">
+      <h1><span>Start with yoga.</span> <span>Make the rest your own.</span></h1>
+      <p>A card game for two. Neither of you knows which pose is next, or how long it will last.</p>
+      <p class="soon">Coming to Google Play for Android</p>
+      <a href="#video">Watch the video</a>
+    </div>
+    <div class="play">
+      <button class="deck" id="deck" type="button" aria-label="Deal a card">
+        <span class="under"></span><span class="under"></span>
+        <span class="turn" id="turn">
+          <span class="face back"><img id="back" src="img/back1.png" width="440" height="616" alt=""></span>
+          <span class="face front"><img id="front" src="img/warriors.png" width="420" height="588" alt=""></span>
+        </span>
+      </button>
+      <button class="button" id="again" type="button" hidden>Deal a card</button>
+      <div class="result">
+        <div class="clock" id="clock"></div>
+        <div aria-live="polite"><h2 id="name">Try it here</h2>
+        <p id="how">Tap the deck. You get a random pose and a random time, just like in the app.</p></div>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+<section class="film" id="video">
+  <div class="wrap">
+    <h2>See it in 48 seconds</h2>
+    <video controls preload="none" playsinline width="1280" height="720" poster="img/video-en.jpg" aria-label="Video: how PoseDeck works"><source src="video/posedeck-en.mp4" type="video/mp4"></video>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <h2>How a game goes</h2>
+    <ol class="steps">
+      <li><img class="phone" src="img/en-home.jpg" width="540" height="1170" loading="lazy" alt="Main screen with two decks, three categories and the Play button"><h3><span>1</span>Pick your decks</h3><p>Play one deck or mix several. Then keep it relaxed, playful or adventurous.</p></li>
+      <li><img class="phone" src="img/en-ready.jpg" width="540" height="1170" loading="lazy" alt="A card called Double tree with its drawing, its instructions and a timer"><h3><span>2</span>Tap Play</h3><p>A random card turns over, and you get a few seconds to get into the pose.</p></li>
+      <li><img class="phone" src="img/en-hold.jpg" width="540" height="1170" loading="lazy" alt="The same card later: the color has drained part of the way"><h3><span>3</span>Hold it together</h3><p>The color drains as time runs out. Your phone vibrates at the end, so you don’t have to watch the screen.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="own">
+  <div class="wrap pair">
+    <img class="phone" src="img/en-create.jpg" width="658" height="1170" loading="lazy" alt="Create a card: name, description, picture, photo or GIF">
+    <div class="words"><h2>Then add your own cards</h2><p>A slow dance. Making tea. Copying each other’s faces. A card can be anything you like to do together.</p><p>Give it a photo or a short GIF, and put it in a deck of its own. The cards you add are dealt along with the rest.</p></div>
+  </div>
+</section>
+<section class="cards">
+  <div class="wrap">
+    <h2>43 illustrated cards to start</h2>
+    <p>Warm-ups, balances, stretches, core work and rest. Each one has a drawing and short instructions, and some of the harder ones suggest an easier version.</p>
+    <ul class="strip"><li class="r"><img src="img/childs_pose.png" width="420" height="588" loading="lazy" alt=""><span>Child’s pose</span></li><li class="r"><img src="img/seated_twist.png" width="420" height="588" loading="lazy" alt=""><span>Seated twist</span></li><li class="p"><img src="img/triangles.png" width="420" height="588" loading="lazy" alt=""><span>Twin triangles</span></li><li class="p"><img src="img/high_lunge.png" width="420" height="588" loading="lazy" alt=""><span>High lunge</span></li><li class="a"><img src="img/dancers.png" width="420" height="588" loading="lazy" alt=""><span>Twin dancers</span></li><li class="a"><img src="img/locusts.png" width="420" height="588" loading="lazy" alt=""><span>Flying locusts</span></li></ul>
+  </div>
+</section>
+<section class="private">
+  <div class="wrap pair">
+    <div class="words"><h2>It can’t go online, on purpose</h2><p>PoseDeck has no internet permission, so Android blocks it from sending anything.</p>
+      <ul class="facts"><li><b>No account, no ads, no tracking.</b> There is nothing to sign up for.</li><li><b>Your cards and photos stay on your phone.</b> They leave it only if you make a backup file, and you choose where it goes.</li><li><b>Lock it if you like.</b> Use a passcode or your fingerprint.</li></ul>
+      <p><a href="https://vdh92.github.io/posedeck-privacy/">Read the privacy policy</a></p></div>
+    <img class="phone" src="img/en-privacy.jpg" width="658" height="1170" loading="lazy" alt="Privacy screen: everything stays on this phone">
+  </div>
+</section>
+<section>
+  <div class="wrap pair">
+    <img class="phone wide" src="img/en-fold.jpg" width="1200" height="906" loading="lazy" alt="Main screen on an unfolded phone">
+    <div class="words"><h2>Room for two on a foldable</h2><p>Unfold your phone and the deck, the card and the buttons spread out to fit. PoseDeck works folded, unfolded and sideways, in English and Spanish.</p></div>
+  </div>
+</section>
+<section class="end">
+  <div class="wrap"><h2>Coming to Google Play</h2><p>For phones and foldables with Android 8 or newer. Pay once: no subscription, no ads.</p></div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <nav><a href="https://vdh92.github.io/posedeck-privacy/">Privacy policy</a><a href="es/" lang="es" hreflang="es">Español</a></nav>
+    <p>Move at your own pace, and stop if anything hurts. PoseDeck is a game, not medical advice or professional instruction. If you’re pregnant, injured or have a health condition, talk to a doctor first.</p>
+    <p>The font is Fredoka, under the SIL Open Font License. Google Play and Android are trademarks of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>
